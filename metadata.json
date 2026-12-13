@@ -1,0 +1,6 @@
+{
+  "name": "Mi Portal",
+  "description": "Plataforma institucional con registro, inicio de sesión seguro, panel privado e historial de accesos en PostgreSQL Neon.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
